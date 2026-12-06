@@ -1,0 +1,55 @@
+// Ajouter une application = ajouter une entrée ici.
+export const APPS = [
+  {
+    id: 'cut-together',
+    name: 'Cut Together',
+    icon: '/img/cut.png',
+    color: '#1650c8',
+    shot: { src: '/img/cut-shot.png', alt: 'Cut Together, vue Montage : liste des extractions, aperçu et séquence finale', width: 1366, height: 768 },
+    summary: 'Découper des passages de plusieurs vidéos et les assembler en une seule vidéo.',
+    highlights: [
+      'Plusieurs vidéos, autant de passages que nécessaire',
+      "Coupes précises à l'image, avec la forme d'onde du son",
+      '100 % local, sans droits administrateur',
+    ],
+    repo: 'MikeDns/MonteurVideo',
+    download: 'https://github.com/MikeDns/MonteurVideo/releases/latest',
+    // « Ouvrir » ne marche qu'à partir de la version de l'appli qui enregistre ce lien.
+    protocol: 'cuttogether://',
+    page: { href: 'https://github.com/MikeDns/MonteurVideo', label: 'Présentation' },
+  },
+  {
+    id: 'download-together',
+    name: 'Download Together',
+    icon: '/img/dt.png',
+    color: '#0d6e8c',
+    summary: 'Télécharger des vidéos YouTube en MP4 ou en audio, et les garder sur votre ordinateur ou votre téléphone.',
+    highlights: [
+      'Sur Windows et sur Android',
+      'Aucun suivi, aucune donnée envoyée',
+      'Pour les vidéos dont vous détenez les droits',
+    ],
+    protocol: 'downloadtogether://',
+    repo: 'MikeDns/download-together-releases',
+    download: 'https://github.com/MikeDns/download-together-releases/releases/latest',
+    android: { repo: 'MikeDns/download-together-android-releases', apk: /^Download-Together-Android-[\d.]+\.apk$/ },
+    page: { href: 'https://github.com/MikeDns/download-together-releases/blob/main/INSTALLATION.md', label: "Guide d'installation" },
+  },
+  {
+    id: 'transcripilote',
+    name: 'TranscriPilote',
+    icon: '/img/tp.svg',
+    color: '#4c3bbf',
+    shot: { src: '/img/tp-transcription.png', alt: 'TranscriPilote : transcription horodatée d’une réunion', width: 2560, height: 1600 },
+    summary: 'Transcrire, résumer et interroger vos réunions, sans qu’aucun mot ne quitte le PC.',
+    highlights: [
+      '100 % hors ligne, sans carte graphique ni droits administrateur',
+      'Résumés, actions à faire et questions par une IA locale',
+      'Français et anglais, mises à jour intégrées',
+    ],
+    protocol: 'transcripilote://',
+    repo: 'MikeDns/TranscriPilote',
+    download: 'https://transcripilote.mikedansou.me/telecharger.html',
+    page: { href: 'https://transcripilote.mikedansou.me/', label: 'Site officiel' },
+  },
+]
