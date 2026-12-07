@@ -14,8 +14,6 @@ export const APPS = [
     ],
     repo: 'MikeDns/MonteurVideo',
     download: 'https://github.com/MikeDns/MonteurVideo/releases/latest',
-    // « Ouvrir » ne marche qu'à partir de la version de l'appli qui enregistre ce lien.
-    protocol: 'cuttogether://',
     page: { href: 'https://github.com/MikeDns/MonteurVideo', label: 'Présentation' },
   },
   {
@@ -47,7 +45,6 @@ export const APPS = [
       'Résumés, actions à faire et questions par une IA locale',
       'Français et anglais, mises à jour intégrées',
     ],
-    protocol: 'transcripilote://',
     repo: 'MikeDns/TranscriPilote',
     download: 'https://transcripilote.mikedansou.me/telecharger.html',
     page: { href: 'https://transcripilote.mikedansou.me/', label: 'Site officiel' },
