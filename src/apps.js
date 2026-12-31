@@ -49,4 +49,19 @@ export const APPS = [
     download: 'https://transcripilote.mikedansou.me/telecharger.html',
     page: { href: 'https://transcripilote.mikedansou.me/', label: 'Site officiel' },
   },
+  {
+    id: 'lyrics-together',
+    name: 'Lyrics Together',
+    icon: '/img/lt.svg',
+    color: '#2440c4',
+    shot: { src: '/img/lt-paroles.png', alt: 'Lyrics Together sur tablette : la liste des morceaux à gauche, les paroles qui défilent à droite', width: 1920, height: 1200 },
+    summary: 'Écouter la musique de votre téléphone avec les paroles qui suivent le chant.',
+    highlights: [
+      'Paroles cherchées automatiquement, et recalées d’un geste si elles sont décalées',
+      'La ligne chantée s’affiche aussi sur l’écran de verrouillage',
+      'Pour les paroles, seuls le titre et l’artiste sont envoyés, jamais la musique',
+    ],
+    android: { repo: 'MikeDns/Lyrics-Together', apk: /^Lyrics-Together-[\d.]+\.apk$/ },
+    page: { href: 'https://github.com/MikeDns/Lyrics-Together', label: 'Présentation' },
+  },
 ]

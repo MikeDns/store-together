@@ -38,7 +38,7 @@ function OpenButton({ app }) {
 function Product({ app }) {
   const windows = useLatest(app.repo)
   const android = useLatest(app.android?.repo)
-  const links = [{ label: 'Windows', href: app.download, version: versionOf(windows) }]
+  const links = app.repo ? [{ label: 'Windows', href: app.download, version: versionOf(windows) }] : []
   if (app.android) {
     links.push({
       label: 'Android',
@@ -99,7 +99,7 @@ export default function App() {
             {APPS.map((a) => (
               <a key={a.id} href={`#${a.id}`}>
                 <img src={a.icon} alt="" width="48" height="48" />
-                <span><strong>{a.name}</strong>{a.android ? 'Windows et Android' : 'Windows'}</span>
+                <span><strong>{a.name}</strong>{[a.repo && 'Windows', a.android && 'Android'].filter(Boolean).join(' et ')}</span>
               </a>
             ))}
           </nav>
