@@ -13,6 +13,12 @@ test("Android : l'APK général, pas la variante armv7 ni le .sha256", () => {
   assert.equal(apkUrl(json, apk), 'u/Download-Together-Android-0.1.13.apk')
 })
 
+test('Lyrics Together : Android seul, APK publié reconnu', () => {
+  const app = APPS.find((a) => a.id === 'lyrics-together')
+  assert.equal(app.repo, undefined)
+  assert.equal(apkUrl({ assets: [asset('Lyrics-Together-0.3.0.apk')] }, app.android.apk), 'u/Lyrics-Together-0.3.0.apk')
+})
+
 test('version lue depuis l’étiquette', () => {
   assert.equal(versionOf({ tag_name: 'android-v0.1.13' }), '0.1.13')
   assert.equal(versionOf({ tag_name: 'v2.3' }), '2.3')
