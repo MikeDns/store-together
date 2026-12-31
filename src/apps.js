@@ -62,6 +62,6 @@ export const APPS = [
       'Pour les paroles, seuls le titre et l’artiste sont envoyés, jamais la musique',
     ],
     android: { repo: 'MikeDns/Lyrics-Together', apk: /^Lyrics-Together-[\d.]+\.apk$/ },
-    page: { href: 'https://github.com/MikeDns/Lyrics-Together', label: 'Présentation' },
+    page: { href: 'https://lyricstogether.mikedansou.me/', label: 'Présentation' },
   },
 ]
